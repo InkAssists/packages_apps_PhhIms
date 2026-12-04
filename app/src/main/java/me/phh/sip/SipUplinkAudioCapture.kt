@@ -54,7 +54,7 @@ object SipUplinkAudioCaptureStarter {
         }
         Rlog.d(logTag, "AudioRecord created with minBufferSize=$minBufferSize, state=${audioRecord.state}")
 
-        val audioManager = SipAudioRecordRouting.pinBuiltinMic(
+        val audioManager = SipAudioRecordRouting.configurePreferredInput(
             logTag = logTag,
             context = context,
             audioRecord = audioRecord,
